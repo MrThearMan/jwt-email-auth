@@ -57,15 +57,15 @@ cryptography = ">=50.0.2"
 PyJWT = ">=2.15.1"
 cffi = ">=2.1.1"
 uritemplate = { version = ">=4.1.1", optional = true }
-PyYAML = { version = ">=5.4.1", optional = true }
+PyYAML = { version = ">=6.0.4", optional = true }
 
 [tool.poetry.group.test.dependencies]
 pytest = "9.2.0"
-coverage = "7.17.3"
+coverage = "7.17.5"
 pytest-django = "4.14.0"
 nox = "2026.10.20"
 uritemplate = "4.2.0"
-PyYAML = "6.0.3"
+PyYAML = "6.0.4"
 
 [tool.poetry.group.docs.dependencies]
 mkdocs = "1.6.1"
